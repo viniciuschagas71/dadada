@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Minha Princesa ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#4b0000,#8b0000,#c1121f);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+overflow:hidden;
+}
+
+.container{
+width:90%;
+max-width:430px;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.3);
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+h1{
+color:#b30000;
+margin-bottom:10px;
+}
+
+.sub{
+color:#666;
+margin-bottom:25px;
+font-style:italic;
+}
+
+button{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:15px;
+background:#b30000;
+color:white;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#8b0000;
+transform:scale(1.03);
+}
+
+.secao{
+display:none;
+margin-top:20px;
+text-align:left;
+}
+
+.card{
+background:#fff3f3;
+border-left:5px solid #b30000;
+padding:15px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.card h3{
+color:#b30000;
+margin-bottom:10px;
+}
+
+.card p{
+color:#444;
+line-height:1.5;
+}
+
+.card a{
+display:inline-block;
+margin-top:10px;
+text-decoration:none;
+background:#b30000;
+color:white;
+padding:10px 15px;
+border-radius:10px;
+}
+
+.voltar{
+background:#555;
+}
+
+.heart{
+position:absolute;
+top:-20px;
+font-size:20px;
+animation:cair linear forwards;
+pointer-events:none;
+}
+
+@keyframes cair{
+to{
+transform:translateY(110vh);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div id="menu">
+
+<h1>❤️ Para Minha Princesa ❤️</h1>
+
+<p class="sub">
+Se você está lendo isso, é porque existe alguém que te ama mais do que consegue colocar em palavras.
+</p>
+
+<button onclick="abrir('cartinhas')">💌 Cartinhas</button>
+
+<button onclick="abrir('musicas')">🎵 Músicas</button>
+
+</div>
+
+<div id="cartinhas" class="secao">
+
+<h1>💌 Cartinhas</h1>
+
+<div class="card">
+<h3>❤️ Eu te amo muito minha princesa</h3>
+<p>
+Você é a melhor parte dos meus dias.
+Mesmo quando estamos longe, eu penso em você o tempo todo.
+Obrigado por existir e por fazer minha vida muito mais feliz.
+❤️
+</p>
+</div>
+
+<div class="card">
+<h3>❤️ Cada dia que passa eu te amo mais</h3>
+<p>
+Achei que já te amava muito...
+Mas a cada dia descubro um novo motivo para amar você ainda mais.
+❤️
+</p>
+</div>
+
+<div class="card">
+<h3>❤️ 13 de novembro</h3>
+<p>
+Conto os dias para poder te abraçar. a distancia e dificil, mas saber que vou ver voce faz toda a espera valer apena.
+❤️
+</p>
+</div>
+
+ <div class="card">
+<h3>❤️ Se algum dia voce duvidar que eu te amo</h3>
+<p>
+Volta aqui.
+
+  So quero que voce lembre que escolhi voce e que voce e muito especial para mim. Mesmo quando eu nao falar ou demonstrar tanto,meu carinho por voce continua aqui.
+❤️
+</p>
+</div>
+ 
+  
+<button class="voltar" onclick="voltar()">⬅ Voltar</button>
+
+</div>
+
+<div id="musicas" class="secao">
+
+<h1>🎵 Músicas</h1>
+
+<div class="card">
+<h3>🎵 As Desvantagens de Amar Alguém que Mora Longe</h3>
+<a href="https://open.spotify.com/track/22dg08ZH3AWZGN1f059yy5?si=Cd4-mUnRTMSH3occhPhhBg&utm_source=copy-link" target="_blank">Ouvir ❤️</a>
+</div>
+
+<div class="card">
+<h3>🌙 O Sol e a Lua</h3>
+<a href="https://open.spotify.com/track/2eTYDc3lQi8ZclnckKJBXv?si=wil4XsmlRVCblbqNso55GQ&utm_source=copy-link" target="_blank">Ouvir ❤️</a>
+</div>
+
+<div class="card">
+<h3>🖼️ Louvre</h3>
+<a href="https://open.spotify.com/track/1tr9YMA6EWEinK99YJhGXj?si=vu3TAH0ETpaZDakWvklzjQ&utm_source=copy-link" target="_blank">Ouvir ❤️</a>
+</div>
+
+<div class="card">
+<h3>🌹 Feminina</h3>
+<a href="https://open.spotify.com/track/6b8uSFBnqgDgNOGDWm7SMd?si=1fxQr6PoQee_7l9hsbD0Mw&utm_source=copy-link" target="_blank">Ouvir ❤️</a>
+</div>
+
+<button class="voltar" onclick="voltar()">⬅ Voltar</button>
+
+</div>
+
+</div>
+
+<script>
+
+function abrir(secao){
+
+document.getElementById("menu").style.display="none";
+
+document.getElementById(secao).style.display="block";
+
+}
+
+function voltar(){
+
+document.getElementById("menu").style.display="block";
+
+document.getElementById("cartinhas").style.display="none";
+
+document.getElementById("musicas").style.display="none";
+
+}
+
+function coracao(){
+
+const c=document.createElement("div");
+
+c.className="heart";
+
+c.innerHTML=["❤️","❤","💖","💕"][Math.floor(Math.random()*4)];
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.remove();
+
+},7000);
+
+}
+
+setInterval(coracao,400);
+
+</script>
+
+</body>
+</html>
